@@ -1,0 +1,355 @@
+SLURM 9551048 101 x1000c3s4b0n0 Mon Dec 21 11:55:22 UTC 2026
+Digest inventory matches evidence/sources.sha256 55
+230 exact subset comparisons by ancestral splitting
+116 exact first-ring ODE coefficient comparisons
+Square and degenerate profiles passed. Unique switch at y^2 + y - 1 = 0.
+Rejected 11 malformed laws or generations.
+Exact diagnostics passed.
+BEGIN LEAN
+Pinned mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Pinned plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+Pinned LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+Pinned importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+Pinned proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+Pinned aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+Pinned Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+Pinned batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+Pinned Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+Verified nine dependency HEADs.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking CoreSplit.lean
+'Recomb.condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.information' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Layers.lean
+'Recomb.Test.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Minorant.lean
+'Recomb.Test.polymatroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Fibre.lean
+'Recomb.Law.obs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.nest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Average.lean
+'Recomb.Law.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.log_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Shannon.lean
+'Recomb.Law.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.shannon' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Surplus.lean
+'Recomb.hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Controls.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Controls.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Copies.lean
+'Recomb.Law.copies_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Offspring.lean
+'Recomb.partitioned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.clone_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Likelihood.lean
+'Recomb.Law.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Law.cross_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Mixture.lean
+'Recomb.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.concavity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Contraction.lean
+'Recomb.clone_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Flag.lean
+'Recomb.common_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rare.lean
+'Recomb.coin_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.starting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.descendants' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Error.lean
+'Recomb.likely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sharp.lean
+'Recomb.small_coin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Alternating.lean
+'Recomb.alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.block_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Collision.lean
+'Recomb.withSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.uses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Cylinder.lean
+'Recomb.clone_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.kernel_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Refinement.lean
+'Recomb.meet_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.kernel_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.trace_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.chance_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Ancestry.lean
+'Recomb.Plan.trace_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Plan.trace_chance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Plan.generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Reverse.lean
+'Recomb.reverse_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Divergence.lean
+'Recomb.atom_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.atom_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.entropy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.entropy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Hellinger.lean
+'Recomb.hd_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hd_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hd_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hd_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hd_aff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.prob_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hd_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Tensor.lean
+'Recomb.power_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.prob_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.affinity_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.prob_reassemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hd_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Patterns.lean
+'Recomb.cyl_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.cyl_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.prob_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.cyl_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.block_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Relabel.lean
+'Recomb.occupied_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Prefix.lean
+'Recomb.pref_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.pref_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Selector.lean
+'Recomb.prob_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.average_ac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.weighted_hd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.one_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Stability.lean
+'Recomb.separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.stable_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Attach.lean
+'Recomb.prob_ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hd_ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.attach_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.prod_cyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.prod_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.regular_hd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Marginal.lean
+'Recomb.cyl_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.floor_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.floor_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Arrays.lean
+'Recomb.array_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.eval_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.array_cyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.array_ent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.array_clone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Charge.lean
+'Recomb.array_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.array_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.selector_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Subset.lean
+'Recomb.count_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Local.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Restricted.lean
+'Recomb.mask_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.mask_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.masked_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Regular.lean
+'Recomb.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Quantitative.lean
+'Recomb.subset_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.marginal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Occupancy.lean
+'Recomb.avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FullSet.lean
+'Recomb.prob_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.falling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.average_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.full_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.iid_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Tagged.lean
+'Recomb.two_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Subdivision.lean
+'Recomb.Profile.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Profile.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Profile.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Lazy.lean
+'Recomb.lazy_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Exponential.lean
+'Recomb.flow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.flow_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.sharp_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BEGIN ROUTES
+Recomb.sharp reaches 133 project constants including itself
+    Recomb.sharp -> Recomb.witness
+    Recomb.sharp -> Recomb.witness -> Recomb.hidden
+    Recomb.sharp -> Recomb.witness -> Recomb.hidden -> Recomb.overhead
+    Recomb.sharp -> Recomb.contraction -> Recomb.Controls.bound -> Recomb.Test.polymatroid
+    Recomb.sharp -> Recomb.contraction
+    Recomb.sharp -> Recomb.contraction -> Recomb.Law.shannon
+    Recomb.sharp -> Recomb.contraction -> Recomb.marginal
+    Recomb.sharp -> Recomb.contraction -> Recomb.concavity -> Recomb.Law.cross_entropy
+    Recomb.sharp -> Recomb.contraction -> Recomb.clone_entropy
+    Recomb.sharp -> Recomb.contraction -> Recomb.clone_entropy -> Recomb.partitioned
+    NO ROUTE to Recomb.residual
+Recomb.profile reaches 152 project constants including itself
+    Recomb.profile -> Recomb.profile._simp_1_1 -> Recomb.sharp
+    Recomb.profile -> Recomb.collision
+    Recomb.profile -> Recomb.collision -> Recomb.uses -> Recomb.block_alt -> Recomb.alt
+    NO ROUTE to Recomb.stable_product
+Recomb.kernel_atom reaches 23 project constants including itself
+    Recomb.kernel_atom -> Recomb.clone_atom
+    Recomb.kernel_atom -> Recomb.mixture
+    NO ROUTE to Recomb.contraction
+Recomb.Plan.trace_kernel reaches 38 project constants including itself
+    Recomb.Plan.trace_kernel -> Recomb.kernel_compose
+    Recomb.Plan.trace_kernel -> Recomb.kernel_compose -> Recomb.meet_part
+    NO ROUTE to Recomb.charge
+Recomb.Plan.generation reaches 181 project constants including itself
+    Recomb.Plan.generation -> Recomb.Plan.trace_chance
+    Recomb.Plan.generation -> Recomb.Plan.trace_chance -> Recomb.chance_compose
+    Recomb.Plan.generation -> Recomb.Plan.trace_chance -> Recomb.chance_compose -> Recomb.Law.copies_proj
+    Recomb.Plan.generation -> Recomb.profile
+    NO ROUTE to Recomb.kernel_atom
+Recomb.sharp_flow reaches 172 project constants including itself
+    Recomb.sharp_flow -> Recomb.flow_bound
+    Recomb.sharp_flow -> Recomb.flow_converse
+    Recomb.sharp_flow -> Recomb.flow_bound -> Recomb.lazy_profile
+    Recomb.sharp_flow -> Recomb.flow_bound -> Recomb.lazy_profile -> Recomb.Profile.step
+    Recomb.sharp_flow -> Recomb.flow_bound -> Recomb.lazy_profile -> Recomb.Profile.step -> Recomb.Profile.branch
+    Recomb.sharp_flow -> Recomb.flow_bound -> Recomb.lazy_profile -> Recomb.Profile.step -> Recomb.Profile.branch -> Recomb.Profile.block
+    Recomb.sharp_flow -> Recomb.sharp
+    NO ROUTE to Recomb.Plan.trace_kernel
+Recomb.charge reaches 138 project constants including itself
+    Recomb.charge -> Recomb.selector_identity
+    Recomb.charge -> Recomb.array_out
+    Recomb.charge -> Recomb.charge._simp_1_1 -> Recomb.array_clone
+    Recomb.charge -> Recomb.clone_entropy
+    Recomb.charge -> Recomb.Controls.bound
+    NO ROUTE to Recomb.telescope
+Recomb.stable_product reaches 81 project constants including itself
+    Recomb.stable_product -> Recomb.telescope
+    Recomb.stable_product -> Recomb.telescope -> Recomb.pref_insert
+    Recomb.stable_product -> Recomb.one_error -> Recomb.idem
+    Recomb.stable_product -> Recomb.relabel
+    Recomb.stable_product -> Recomb.telescope -> Recomb.hd_lipschitz
+    Recomb.stable_product -> Recomb.telescope -> Recomb.hd_lipschitz -> Recomb.hd_push
+    Recomb.stable_product -> Recomb.one_error -> Recomb.cost_nonneg -> Recomb.entropy_lower
+    Recomb.stable_product -> Recomb.one_error -> Recomb.weighted_hd
+    Recomb.stable_product -> Recomb.separates
+    NO ROUTE to Recomb.charge
+Recomb.restricted reaches 124 project constants including itself
+    Recomb.restricted -> Recomb.Local.extend
+    Recomb.restricted -> Recomb.Local.extend -> Recomb.count_sep
+    Recomb.restricted -> Recomb.masked_blocks
+    Recomb.restricted -> Recomb.mask_total
+    Recomb.restricted -> Recomb.concavity
+    Recomb.restricted -> Recomb.clone_entropy
+    NO ROUTE to Recomb.stable_product
+Recomb.quantitative reaches 240 project constants including itself
+    Recomb.quantitative -> Recomb.residual
+    Recomb.quantitative -> Recomb.residual -> Recomb.remove
+    Recomb.quantitative -> Recomb.residual -> Recomb.regular_hd
+    Recomb.quantitative -> Recomb.residual -> Recomb.stable_product
+    Recomb.quantitative -> Recomb.residual -> Recomb.entropy_upper -> Recomb.atom_upper -> Recomb.reverse_point
+    Recomb.quantitative -> Recomb.residual -> Recomb.floor_dom
+    Recomb.quantitative -> Recomb.restricted
+    Recomb.quantitative -> Recomb.array_out
+    NO ROUTE to Recomb.charge
+Recomb.marginal_gap reaches 249 project constants including itself
+    Recomb.marginal_gap -> Recomb.finite_gap
+    Recomb.marginal_gap -> Recomb.finite_gap -> Recomb.subset_total
+    Recomb.marginal_gap -> Recomb.finite_gap -> Recomb.quantitative
+    Recomb.marginal_gap -> Recomb.finite_gap -> Recomb.charge
+    NO ROUTE to Recomb.witness
+Recomb.iid_sharp reaches 151 project constants including itself
+    Recomb.iid_sharp -> Recomb.iid
+    Recomb.iid_sharp -> Recomb.iid -> Recomb.avoidance
+    Recomb.iid_sharp -> Recomb.full_set
+    Recomb.iid_sharp -> Recomb.full_set -> Recomb.average_step
+    Recomb.iid_sharp -> Recomb.full_set -> Recomb.average_step -> Recomb.falling
+    Recomb.iid_sharp -> Recomb.sharp
+    NO ROUTE to Recomb.tails
+Recomb.tagged reaches 9 project constants including itself
+    Recomb.tagged -> Recomb.fraction
+    Recomb.tagged -> Recomb.occupiedMean
+    Recomb.tagged -> Recomb.bracket
+    NO ROUTE to Recomb.stable_product
+Recomb.tails reaches 3 project constants including itself
+    Recomb.tails -> Recomb.two_bounds
+    NO ROUTE to Recomb.sharp
+Proof dependency routes passed.
+END ROUTES
+BEGIN KERNEL REPLAY
+replaying CoreSplit
+replaying Layers
+replaying Minorant
+replaying Fibre
+replaying Average
+replaying Shannon
+replaying Surplus
+replaying Copies
+replaying Offspring
+replaying Likelihood
+replaying Mixture
+replaying Contraction
+replaying Flag
+replaying Rare
+replaying Error
+replaying Sharp
+replaying Alternating
+replaying Collision
+replaying Cylinder
+replaying Refinement
+replaying Ancestry
+replaying Reverse
+replaying Divergence
+replaying Hellinger
+replaying Tensor
+replaying Patterns
+replaying Relabel
+replaying Prefix
+replaying Selector
+replaying Stability
+replaying Attach
+replaying Marginal
+replaying Arrays
+replaying Charge
+replaying Subset
+replaying Restricted
+replaying Regular
+replaying Quantitative
+replaying Occupancy
+replaying FullSet
+replaying Tagged
+replaying Subdivision
+replaying Lazy
+replaying Exponential
+END KERNEL REPLAY
+PASS 44 modules and 138 named standard-only reports.
+END LEAN
+PASS 44 modules and 138 named standard-only reports.
+Checked 14 route summaries and 44 kernel replay lines.
+Rejected forbidden dependency, renamed, missing and duplicated reports.
+Digest inventory matches evidence/sources.sha256 55
+Fresh Lean and exact checks passed.

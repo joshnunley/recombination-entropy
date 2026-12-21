@@ -1,0 +1,90 @@
+import Ancestry
+import Exponential
+import Quantitative
+import Tagged
+import Lean
+/-! Supplementary dependency diagnostic. Traverse references in declaration
+bodies inside the Recomb namespace, including opaque theorem proofs.
+Type signatures alone are not traversed as separate dependencies. -/
+open Lean
+namespace Routes
+
+def localName (n : Name) : Bool :=
+  (`Recomb).isPrefixOf n ||
+    (n.toString.startsWith "_private." && n.toString.contains "Recomb.")
+
+partial def routes (env : Environment) (root : Name) :
+    Std.HashMap Name (List Name) := Id.run do
+  let mut table := (∅ : Std.HashMap Name (List Name)).insert root [root]
+  let mut queue := #[root]
+  let mut i := 0
+  while h : i < queue.size do
+    let cur := queue[i]
+    i := i + 1
+    let some info := env.find? cur | continue
+    let some e := info.value? true | continue
+    for child in e.getUsedConstants do
+      if localName child && !table.contains child then
+        table := table.insert child (child :: table.getD cur [])
+        queue := queue.push child
+  return table
+
+def tests : List (Name × List Name × List Name) :=
+  [(`Recomb.sharp,
+    [`Recomb.witness, `Recomb.hidden, `Recomb.overhead, `Recomb.Test.polymatroid, `Recomb.contraction, `Recomb.Law.shannon, `Recomb.marginal, `Recomb.Law.cross_entropy, `Recomb.clone_entropy, `Recomb.partitioned],
+    [`Recomb.residual]),
+   (`Recomb.profile,
+    [`Recomb.sharp, `Recomb.collision, `Recomb.alt],
+    [`Recomb.stable_product]),
+   (`Recomb.kernel_atom,
+    [`Recomb.clone_atom, `Recomb.mixture],
+    [`Recomb.contraction]),
+   (`Recomb.Plan.trace_kernel,
+    [`Recomb.kernel_compose, `Recomb.meet_part],
+    [`Recomb.charge]),
+   (`Recomb.Plan.generation,
+    [`Recomb.Plan.trace_chance, `Recomb.chance_compose, `Recomb.Law.copies_proj, `Recomb.profile],
+    [`Recomb.kernel_atom]),
+   (`Recomb.sharp_flow,
+    [`Recomb.flow_bound, `Recomb.flow_converse, `Recomb.lazy_profile, `Recomb.Profile.step, `Recomb.Profile.branch, `Recomb.Profile.block, `Recomb.sharp],
+    [`Recomb.Plan.trace_kernel]),
+   (`Recomb.charge,
+    [`Recomb.selector_identity, `Recomb.array_out, `Recomb.array_clone, `Recomb.clone_entropy, `Recomb.Controls.bound],
+    [`Recomb.telescope]),
+   (`Recomb.stable_product,
+    [`Recomb.telescope, `Recomb.pref_insert, `Recomb.idem, `Recomb.relabel, `Recomb.hd_lipschitz, `Recomb.hd_push, `Recomb.entropy_lower, `Recomb.weighted_hd, `Recomb.separates],
+    [`Recomb.charge]),
+   (`Recomb.restricted,
+    [`Recomb.Local.extend, `Recomb.count_sep, `Recomb.masked_blocks, `Recomb.mask_total, `Recomb.concavity, `Recomb.clone_entropy],
+    [`Recomb.stable_product]),
+   (`Recomb.quantitative,
+    [`Recomb.residual, `Recomb.remove, `Recomb.regular_hd, `Recomb.stable_product, `Recomb.reverse_point, `Recomb.floor_dom, `Recomb.restricted, `Recomb.array_out],
+    [`Recomb.charge]),
+   (`Recomb.marginal_gap,
+    [`Recomb.finite_gap, `Recomb.subset_total, `Recomb.quantitative, `Recomb.charge],
+    [`Recomb.witness]),
+   (`Recomb.iid_sharp,
+    [`Recomb.iid, `Recomb.avoidance, `Recomb.full_set, `Recomb.average_step, `Recomb.falling, `Recomb.sharp],
+    [`Recomb.tails]),
+   (`Recomb.tagged,
+    [`Recomb.fraction, `Recomb.occupiedMean, `Recomb.bracket],
+    [`Recomb.stable_product]),
+   (`Recomb.tails,
+    [`Recomb.two_bounds],
+    [`Recomb.sharp])]
+
+set_option maxHeartbeats 2000000 in
+run_cmd do
+  let env ← getEnv
+  for (root,yes,no) in tests do
+    unless env.contains root do throwError "Unknown root {root}"
+    let t := routes env root
+    logInfo m!"{root} reaches {t.size} project constants including itself"
+    for n in yes ++ no do
+      unless env.contains n do throwError "Unknown declaration {n}"
+      unless t.contains n == yes.contains n do throwError "Dependency mismatch {root} -> {n}"
+      match t[n]? with
+      | some path => logInfo m!"    {String.intercalate " -> " (path.reverse.map fun x => x.toString)}"
+      | none => logInfo m!"    NO ROUTE to {n}"
+  logInfo "Proof dependency routes passed."
+end Routes
