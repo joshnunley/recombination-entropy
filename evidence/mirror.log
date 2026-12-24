@@ -1,29 +1,6 @@
-SLURM 9551048 x1000c3s4b0n0 Mon Dec 21 11:11:26 UTC 2026
+SLURM 9573456 x1000c3s1b1n0 Thu Dec 24 00:42:36 UTC 2026
 Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
-Python 3.12.11
-tex.tar.xz: OK
-pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)
-kpathsea version 6.4.2
-Copyright 2026 Han The Thanh (pdfTeX) et al.
-There is NO warranty.  Redistribution of this software is
-covered by the terms of both the pdfTeX copyright and
-the Lesser GNU General Public License.
-For more information about these matters, see the file
-named COPYING and the pdfTeX source.
-Primary author of pdfTeX: Han The Thanh (pdfTeX) et al.
-Compiled with libpng 1.6.55; using libpng 1.6.55
-Compiled with zlib 1.3.2; using zlib 1.3.2
-Compiled with xpdf version 4.06
-/tmp/recombtex.kRl4ir38/texmf-dist/tex/latex/lm/lmodern.sty
-Need newtxtext.sty
-/tmp/recombtex.kRl4ir38/texmf-dist/tex/latex/amscls/amsthm.sty
-/tmp/recombtex.kRl4ir38/texmf-dist/tex/latex/amsmath/amsmath.sty
-/tmp/recombtex.kRl4ir38/texmf-dist/tex/latex/natbib/natbib.sty
-Need mathtools.sty
-Need microtype.sty
-/tmp/recombtex.kRl4ir38/texmf-dist/tex/latex/bookmark/bookmark.sty
-/tmp/recombtex.kRl4ir38/texmf-dist/tex/latex/geometry/geometry.sty
-Compiler snapshot ready on x1000c3s4b0n0
+Python 3.12.6
 LeanSearchClient 20 aafb1de9355ae6dbb07893689b108264486c5226b3cb0828c7f709255b3590c4
 Qq 70 ea7423b357570d1976a78252f6c93dd25d2bec96b7f4b130399e92c1990ae105
 aesop 660 5b4b7488aef788bac99912c3cb9ed2cce25149b6581a0edc306325e9de3fe882

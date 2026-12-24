@@ -2,6 +2,12 @@ import Ancestry
 import Exponential
 import Quantitative
 import Tagged
+import Floors
+import Observation
+import Square
+import Changes
+import Fragmentation
+import StateLoss
 import Lean
 /-! Supplementary dependency diagnostic. Traverse references in declaration
 bodies inside the Recomb namespace, including opaque theorem proofs.
@@ -71,7 +77,79 @@ def tests : List (Name × List Name × List Name) :=
     [`Recomb.stable_product]),
    (`Recomb.tails,
     [`Recomb.two_bounds],
-    [`Recomb.sharp])]
+    [`Recomb.sharp]),
+   (`Recomb.supremum,
+    [`Recomb.positive_supremum, `Recomb.contract, `Recomb.approach, `Recomb.hidden_bounds, `Recomb.hidden_le, `Recomb.bit_ratio, `Recomb.tc_recomb_noisy, `Recomb.charge],
+    [`Recomb.stable_product, `Recomb.witness]),
+   (`Recomb.static_comparison,
+    [`Recomb.surplus_test, `Recomb.lift_mono, `Recomb.Test.polymatroid],
+    [`Recomb.Law.shannon]),
+   (`Recomb.fair_supremum,
+    [`Recomb.fair_form, `Recomb.fair_recomb, `Recomb.fair_series],
+    [`Recomb.contract]),
+   (`Recomb.positive_limit_iff,
+    [`Recomb.limit_missing, `Recomb.reach, `Recomb.site_quantitative, `Recomb.quantitative, `Recomb.stable_product, `Recomb.bitWords_value, `Recomb.tc_recomb_noisy],
+    [`Recomb.floor_rate, `Recomb.recomb_comp]),
+   (`Recomb.floor_rate,
+    [`Recomb.floor_gap, `Recomb.floor_input, `Recomb.site_quantitative, `Recomb.quantitative, `Recomb.bit_ratio],
+    [`Recomb.reach]),
+   (`Recomb.discrete_supremum,
+    [`Recomb.generation_rep, `Recomb.recomb_comp, `Recomb.prob_comp, `Recomb.coef_generation, `Recomb.coef_profile, `Recomb.joined_generation, `Recomb.supremum, `Recomb.split_refine],
+    [`Recomb.flow, `Recomb.Plan.generation]),
+   (`Recomb.continuous_supremum,
+    [`Recomb.solution_rep, `Recomb.solution_unique, `Recomb.flow_deriv, `Recomb.branching, `Recomb.flow_solves, `Recomb.coef_flow, `Recomb.joined_flow, `Recomb.supremum],
+    [`Recomb.generation_rep, `Recomb.sharp_flow]),
+   (`Recomb.least_base,
+    [`Recomb.discrete_bound, `Recomb.iterate_contract, `Recomb.contract],
+    [`Recomb.flow]),
+   (`Recomb.greatest_rate,
+    [`Recomb.flow_submul, `Recomb.flow_expansion, `Recomb.flow_contract, `Recomb.flow_decay, `Recomb.continuous_supremum],
+    [`Recomb.sharp_flow, `Recomb.production]),
+   (`Recomb.production_infimum,
+    [`Recomb.solution_production, `Recomb.production_ge, `Recomb.production_loss, `Recomb.solution_lower, `Recomb.solution_decay, `Recomb.greatest_rate],
+    [`Recomb.large_times]),
+   (`Recomb.large_times,
+    [`Recomb.uses_pairs, `Recomb.price_pairs],
+    [`Recomb.contract]),
+   (`Recomb.random_time,
+    [`Recomb.hidden_supremum, `Recomb.solution_rep, `Recomb.coef_profile],
+    [`Recomb.greatest_rate]),
+   (`Recomb.square_answers,
+    [`Recomb.square_profile, `Recomb.square_discrete, `Recomb.discrete_supremum],
+    [`Recomb.flow]),
+   (`Recomb.flow_changes,
+    [`Recomb.flow_polynomials],
+    [`Recomb.discrete_order]),
+   (`Recomb.discrete_stable,
+    [`Recomb.discrete_order, `Recomb.dominates_eventually],
+    [`Recomb.flow]),
+   (`Recomb.lineage_discrete,
+    [`Recomb.joined_parents, `Recomb.mixture_profile, `Recomb.walk_moment, `Recomb.bracket_mono],
+    [`Recomb.poissonWalk]),
+   (`Recomb.lineage_continuous,
+    [`Recomb.joined_parents, `Recomb.mixture_profile, `Recomb.poisson_moment, `Recomb.walk_moment],
+    [`Recomb.contract]),
+   (`Recomb.unequal_limit,
+    [`Recomb.lineage_discrete, `Recomb.finite_profile, `Recomb.step_limit, `Recomb.fixed_limit, `Recomb.walk_char, `Recomb.bracket_close],
+    [`Recomb.poisson_char]),
+   (`Recomb.continuous_limit,
+    [`Recomb.lineage_continuous, `Recomb.finite_profile, `Recomb.step_limit, `Recomb.poisson_limit, `Recomb.poisson_char],
+    [`Recomb.fixed_limit]),
+   (`Recomb.near_equal,
+    [`Recomb.lineage_discrete, `Recomb.average_limit, `Recomb.fixed_limit, `Recomb.occ_continuous],
+    [`Recomb.step_limit]),
+   (`Recomb.Quantum.state_supremum,
+    [`Recomb.Quantum.state_contract, `Recomb.static_comparison, `Recomb.Quantum.entropy_sub, `Recomb.Quantum.quantum_sub, `Recomb.Quantum.strong, `Recomb.Quantum.vN_concave, `Recomb.Quantum.split_spectral, `Recomb.Quantum.entry_split, `Recomb.Quantum.recomb_law, `Recomb.Quantum.total_law, `Recomb.positive_supremum],
+    [`Recomb.Quantum.vN_deriv]),
+   (`Recomb.Quantum.state_discrete,
+    [`Recomb.Quantum.state_generation, `Recomb.Quantum.state_comp, `Recomb.Quantum.state_supremum, `Recomb.coef_generation],
+    [`Recomb.flow]),
+   (`Recomb.Quantum.state_continuous,
+    [`Recomb.Quantum.state_rep, `Recomb.Quantum.state_unique, `Recomb.Quantum.state_flow, `Recomb.branching, `Recomb.Quantum.state_supremum, `Recomb.coef_flow],
+    [`Recomb.Quantum.vN_deriv]),
+   (`Recomb.Quantum.state_infimum,
+    [`Recomb.Quantum.stateProduction_ge, `Recomb.Quantum.state_loss, `Recomb.Quantum.vN_deriv, `Recomb.Quantum.vN_log, `Recomb.Quantum.klein, `Recomb.Quantum.stateProduction_law, `Recomb.production_infimum, `Recomb.flow_decay],
+    [`Recomb.Quantum.state_discrete])]
 
 set_option maxHeartbeats 2000000 in
 run_cmd do

@@ -79,7 +79,7 @@ def audit(log):
     expected = ["replaying "+name[:-5] for name in seq] + ["END KERNEL REPLAY"]
     require(kernel.splitlines() == expected, "kernel replay record")
     planned = re.findall(r"\(`(Recomb\.[\w.]+),", (LEAN/"Routes.lean.in").read_text())
-    require(len(set(planned)) == len(planned) == 14 and
+    require(len(set(planned)) == len(planned) == 38 and
             re.findall(r"^(\S+) reaches \d+ project constants including itself$",routes,re.M) == planned,
             "unexpected proof dependency roots")
     require(routes.rstrip().endswith("Proof dependency routes passed.\nEND ROUTES"),

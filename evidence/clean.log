@@ -1,5 +1,5 @@
-SLURM 9551048 101 x1000c3s4b0n0 Mon Dec 21 11:55:22 UTC 2026
-Digest inventory matches evidence/sources.sha256 55
+SLURM 9573456 x1000c3s1b1n0 Thu Dec 24 12:41:22 AM UTC 2026
+Digest inventory matches evidence/sources.sha256 93
 230 exact subset comparisons by ancestral splitting
 116 exact first-ring ODE coefficient comparisons
 Square and degenerate profiles passed. Unique switch at y^2 + y - 1 = 0.
@@ -199,6 +199,253 @@ Checking Exponential.lean
 'Recomb.flow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Recomb.flow_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Recomb.sharp_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Blocks.lean
+'Recomb.rep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.prod_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.occupied_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.expect_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Coefficient.lean
+'Recomb.coef_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.controls_coef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.local_coef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.price_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.coef_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Words.lean
+'Recomb.cyl_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.block_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.averaged_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.cost_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.ent_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.out_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Balance.lean
+'Recomb.marg_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.tc_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.ent_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.balance_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.balance_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Hide.lean
+'Recomb.common_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.split_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hidden_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hidden_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Channel.lean
+'Recomb.marg_noisy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.split_noisy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.tc_noisy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.tc_recomb_noisy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hidden_noisy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bits.lean
+'Recomb.bit_tc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.bit_hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.bit_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.bit_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.bitWords_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.bitWords_tc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Static.lean
+'Recomb.surplus_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.static_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Exact.lean
+'Recomb.positive_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.near_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.positive_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Halves.lean
+'Recomb.split_whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.split_apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.fair_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.fair_recomb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.fair_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.fair_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.both_coef' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Limits.lean
+'Recomb.tc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.hidden_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.sharp_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.not_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.site_quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.limit_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.limit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.positive_limit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Floors.lean
+'Recomb.floor_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.bitWords_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.floor_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.floor_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Refine.lean
+'Recomb.sum_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.inside_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.joined_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.choice_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.prob_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.joined_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.recomb_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Generations.lean
+'Recomb.inside_uses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.price_joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.coef_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.joined_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.generation_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.discrete_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Generator.lean
+'Recomb.prod_refineAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.gen_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.evolve_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.evolve_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.evolve_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.prob_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.joined_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.coef_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Branching.lean
+'Recomb.refineAt_whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.branch_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.gap_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.branching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Evolution.lean
+'Recomb.flow_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.solution_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.solution_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.continuous_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rates.lean
+'Recomb.profile_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.least_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.flow_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.flow_submul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.flow_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.greatest_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.rate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Production.lean
+'Recomb.marg_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.production_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.production_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.solution_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.solution_production' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.production_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LargeTimes.lean
+'Recomb.uses_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.price_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.large_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Parents.lean
+'Recomb.ofLabels_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.joined_parents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.bracket_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.fair_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Observation.lean
+'Recomb.hidden_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.random_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.random_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Square.lean
+'Recomb.square_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.square_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.square_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.square_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.square_flow_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.square_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.square_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Changes.lean
+'Recomb.flow_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.flow_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.flow_maximizers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.dominates_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.discrete_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.discrete_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Transition.lean
+'Recomb.bracket_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.step_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.average_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.finite_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Lineage.lean
+'Recomb.walk_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.poisson_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.mixture_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.lineage_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.lineage_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Triangular.lean
+'Recomb.stepChar_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.power_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.walk_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.poisson_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.fixed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.poisson_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Fragmentation.lean
+'Recomb.unequal_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.continuous_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.equal_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.equal_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.near_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.near_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.binary_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.binary_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Spectral.lean
+'Recomb.Quantum.vN_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.vN_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.vN_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.over_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.over_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.gain_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.gain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.gain_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Relative.lean
+'Recomb.Quantum.trace_ptr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.gain_ptr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.track_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.track_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.best_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.track_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Strong.lean
+'Recomb.Quantum.spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.turn_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.ptr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.wide_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.soft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Reduce.lean
+'Recomb.Quantum.three_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.three_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.three_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.three_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.three_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.quantum_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Traces.lean
+'Recomb.Quantum.pick_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.sum_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.entry_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.entry_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.entry_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Concave.lean
+'Recomb.Quantum.vN_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.vN_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.klein' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Additive.lean
+'Recomb.Quantum.neg_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.split_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking States.lean
+'Recomb.Quantum.entropy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_recomb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.recomb_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.recomb_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.total_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StateTime.lean
+'Recomb.Quantum.state_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StateLoss.lean
+'Recomb.Quantum.vN_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.vN_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.stateProduction_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.stateProduction_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recomb.Quantum.state_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
 BEGIN ROUTES
 Recomb.sharp reaches 133 project constants including itself
     Recomb.sharp -> Recomb.witness
@@ -298,6 +545,178 @@ Recomb.tagged reaches 9 project constants including itself
 Recomb.tails reaches 3 project constants including itself
     Recomb.tails -> Recomb.two_bounds
     NO ROUTE to Recomb.sharp
+Recomb.supremum reaches 316 project constants including itself
+    Recomb.supremum -> Recomb.positive_supremum
+    Recomb.supremum -> Recomb.ratio_le -> Recomb.contract
+    Recomb.supremum -> Recomb.positive_supremum -> Recomb.approach
+    Recomb.supremum -> Recomb.positive_supremum -> Recomb.approach -> Recomb.near_price -> Recomb.bitWords_ratio -> Recomb.bit_ratio -> Recomb.bit_hidden -> Recomb.hidden_bounds
+    Recomb.supremum -> Recomb.positive_supremum -> Recomb.approach -> Recomb.near_price -> Recomb.bitWords_ratio -> Recomb.bit_ratio -> Recomb.bit_hidden -> Recomb.hidden_bounds -> Recomb.hidden_le
+    Recomb.supremum -> Recomb.positive_supremum -> Recomb.approach -> Recomb.near_price -> Recomb.bitWords_ratio -> Recomb.bit_ratio
+    Recomb.supremum -> Recomb.positive_supremum -> Recomb.approach -> Recomb.bitWords_pos -> Recomb.bitWords_tc -> Recomb.tc_recomb_noisy
+    Recomb.supremum -> Recomb.ratio_le -> Recomb.contract -> Recomb.balance_le -> Recomb.charge
+    NO ROUTE to Recomb.stable_product
+    NO ROUTE to Recomb.witness
+Recomb.static_comparison reaches 65 project constants including itself
+    Recomb.static_comparison -> Recomb.surplus_test
+    Recomb.static_comparison -> Recomb.lift_mono
+    Recomb.static_comparison -> Recomb.Test.polymatroid
+    NO ROUTE to Recomb.Law.shannon
+Recomb.fair_supremum reaches 55 project constants including itself
+    Recomb.fair_supremum -> Recomb.fair_form
+    Recomb.fair_supremum -> Recomb.fair_recomb
+    Recomb.fair_supremum -> Recomb.fair_scale -> Recomb.fair_series
+    NO ROUTE to Recomb.contract
+Recomb.positive_limit_iff reaches 433 project constants including itself
+    Recomb.positive_limit_iff -> Recomb.limit_missing
+    Recomb.positive_limit_iff -> Recomb.reach_sequence -> Recomb.reach
+    Recomb.positive_limit_iff -> Recomb.limit_missing -> Recomb.site_quantitative
+    Recomb.positive_limit_iff -> Recomb.limit_missing -> Recomb.site_quantitative -> Recomb.quantitative
+    Recomb.positive_limit_iff -> Recomb.limit_missing -> Recomb.site_quantitative -> Recomb.quantitative -> Recomb.residual -> Recomb.stable_product
+    Recomb.positive_limit_iff -> Recomb.reach_sequence -> Recomb.reach -> Recomb.bitWords_value
+    Recomb.positive_limit_iff -> Recomb.reach_sequence -> Recomb.reach -> Recomb.bitWords_pos -> Recomb.bitWords_tc -> Recomb.tc_recomb_noisy
+    NO ROUTE to Recomb.floor_rate
+    NO ROUTE to Recomb.recomb_comp
+Recomb.floor_rate reaches 424 project constants including itself
+    Recomb.floor_rate -> Recomb.floor_gap
+    Recomb.floor_rate -> Recomb.floor_input
+    Recomb.floor_rate -> Recomb.floor_gap -> Recomb.site_quantitative
+    Recomb.floor_rate -> Recomb.floor_gap -> Recomb.site_quantitative -> Recomb.quantitative
+    Recomb.floor_rate -> Recomb.floor_input -> Recomb.bitWords_ratio -> Recomb.bit_ratio
+    NO ROUTE to Recomb.reach
+Recomb.discrete_supremum reaches 380 project constants including itself
+    Recomb.discrete_supremum -> Recomb.generation_rep
+    Recomb.discrete_supremum -> Recomb.generation_rep -> Recomb.recomb_comp
+    Recomb.discrete_supremum -> Recomb.prob_generation -> Recomb.prob_comp
+    Recomb.discrete_supremum -> Recomb.coef_generation
+    Recomb.discrete_supremum -> Recomb.coef_generation -> Recomb.coef_profile
+    Recomb.discrete_supremum -> Recomb.coef_generation -> Recomb.joined_generation
+    Recomb.discrete_supremum -> Recomb.supremum
+    Recomb.discrete_supremum -> Recomb.generation_rep -> Recomb.recomb_comp -> Recomb.split_refine
+    NO ROUTE to Recomb.flow
+    NO ROUTE to Recomb.Plan.generation
+Recomb.continuous_supremum reaches 434 project constants including itself
+    Recomb.continuous_supremum -> Recomb.solution_rep
+    Recomb.continuous_supremum -> Recomb.solution_rep -> Recomb.solution_unique
+    Recomb.continuous_supremum -> Recomb.flow_solves -> Recomb.flow_deriv
+    Recomb.continuous_supremum -> Recomb.flow_solves -> Recomb.flow_deriv -> Recomb.branching
+    Recomb.continuous_supremum -> Recomb.flow_solves
+    Recomb.continuous_supremum -> Recomb.coef_flow
+    Recomb.continuous_supremum -> Recomb.coef_flow -> Recomb.joined_flow
+    Recomb.continuous_supremum -> Recomb.supremum
+    NO ROUTE to Recomb.generation_rep
+    NO ROUTE to Recomb.sharp_flow
+Recomb.least_base reaches 390 project constants including itself
+    Recomb.least_base -> Recomb.discrete_bound
+    Recomb.least_base -> Recomb.discrete_bound -> Recomb.iterate_contract
+    Recomb.least_base -> Recomb.discrete_bound -> Recomb.iterate_contract -> Recomb.contract
+    NO ROUTE to Recomb.flow
+Recomb.greatest_rate reaches 469 project constants including itself
+    Recomb.greatest_rate -> Recomb.flow_decay -> Recomb.flow_pow -> Recomb.flow_submul
+    Recomb.greatest_rate -> Recomb.flow_expansion
+    Recomb.greatest_rate -> Recomb.flow_decay -> Recomb.flow_pow -> Recomb.flow_submul -> Recomb.flow_contract
+    Recomb.greatest_rate -> Recomb.flow_decay
+    Recomb.greatest_rate -> Recomb.flow_decay -> Recomb.flow_pow -> Recomb.flow_submul -> Recomb.continuous_supremum
+    NO ROUTE to Recomb.sharp_flow
+    NO ROUTE to Recomb.production
+Recomb.production_infimum reaches 506 project constants including itself
+    Recomb.production_infimum -> Recomb.solution_decay -> Recomb.solution_production
+    Recomb.production_infimum -> Recomb.production_ge
+    Recomb.production_infimum -> Recomb.production_ge -> Recomb.production_loss
+    Recomb.production_infimum -> Recomb.solution_decay -> Recomb.solution_pos -> Recomb.solution_lower
+    Recomb.production_infimum -> Recomb.solution_decay
+    Recomb.production_infimum -> Recomb.greatest_rate
+    NO ROUTE to Recomb.large_times
+Recomb.large_times reaches 115 project constants including itself
+    Recomb.large_times -> Recomb.price_pairs -> Recomb.uses_pairs
+    Recomb.large_times -> Recomb.price_pairs
+    NO ROUTE to Recomb.contract
+Recomb.random_time reaches 445 project constants including itself
+    Recomb.random_time -> Recomb.hidden_supremum
+    Recomb.random_time -> Recomb.solution_rep
+    Recomb.random_time -> Recomb.hidden_supremum -> Recomb.coef_profile
+    NO ROUTE to Recomb.greatest_rate
+Recomb.square_answers reaches 419 project constants including itself
+    Recomb.square_answers -> Recomb.square_one_two -> Recomb.square_discrete -> Recomb.square_profile
+    Recomb.square_answers -> Recomb.square_one_two -> Recomb.square_discrete
+    Recomb.square_answers -> Recomb.discrete_supremum
+    NO ROUTE to Recomb.flow
+Recomb.flow_changes reaches 25 project constants including itself
+    Recomb.flow_changes -> Recomb.flow_polynomials
+    NO ROUTE to Recomb.discrete_order
+Recomb.discrete_stable reaches 33 project constants including itself
+    Recomb.discrete_stable -> Recomb.discrete_order
+    Recomb.discrete_stable -> Recomb.discrete_order -> Recomb.dominates_eventually
+    NO ROUTE to Recomb.flow
+Recomb.lineage_discrete reaches 62 project constants including itself
+    Recomb.lineage_discrete -> Recomb.joined_parents
+    Recomb.lineage_discrete -> Recomb.mixture_profile
+    Recomb.lineage_discrete -> Recomb.walk_moment
+    Recomb.lineage_discrete -> Recomb.mixture_profile -> Recomb.bracket_mono
+    NO ROUTE to Recomb.poissonWalk
+Recomb.lineage_continuous reaches 68 project constants including itself
+    Recomb.lineage_continuous -> Recomb.joined_parents
+    Recomb.lineage_continuous -> Recomb.mixture_profile
+    Recomb.lineage_continuous -> Recomb.poisson_moment
+    Recomb.lineage_continuous -> Recomb.poisson_moment -> Recomb.walk_moment
+    NO ROUTE to Recomb.contract
+Recomb.unequal_limit reaches 107 project constants including itself
+    Recomb.unequal_limit -> Recomb.normal_discrete -> Recomb.discrete_form -> Recomb.lineage_discrete
+    Recomb.unequal_limit -> Recomb.normal_discrete -> Recomb.finite_profile
+    Recomb.unequal_limit -> Recomb.normal_discrete -> Recomb.step_limit
+    Recomb.unequal_limit -> Recomb.normal_discrete -> Recomb.fixed_limit
+    Recomb.unequal_limit -> Recomb.normal_discrete -> Recomb.fixed_limit -> Recomb.walk_char
+    Recomb.unequal_limit -> Recomb.normal_discrete -> Recomb.finite_profile -> Recomb.bracket_close
+    NO ROUTE to Recomb.poisson_char
+Recomb.continuous_limit reaches 108 project constants including itself
+    Recomb.continuous_limit -> Recomb.continuous_limit' -> Recomb.continuous_form -> Recomb.lineage_continuous
+    Recomb.continuous_limit -> Recomb.continuous_limit' -> Recomb.finite_profile
+    Recomb.continuous_limit -> Recomb.continuous_limit' -> Recomb.step_limit
+    Recomb.continuous_limit -> Recomb.continuous_limit' -> Recomb.poisson_limit
+    Recomb.continuous_limit -> Recomb.continuous_limit' -> Recomb.poisson_limit -> Recomb.poisson_char
+    NO ROUTE to Recomb.fixed_limit
+Recomb.near_equal reaches 100 project constants including itself
+    Recomb.near_equal -> Recomb.discrete_form -> Recomb.lineage_discrete
+    Recomb.near_equal -> Recomb.average_limit
+    Recomb.near_equal -> Recomb.fixed_limit
+    Recomb.near_equal -> Recomb.limitProfile_continuous -> Recomb.occ_continuous
+    NO ROUTE to Recomb.step_limit
+Recomb.Quantum.state_supremum reaches 501 project constants including itself
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.state_contract
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.state_contract -> Recomb.static_comparison
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.state_contract -> Recomb.Quantum.entropy_sub
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.state_contract -> Recomb.Quantum.entropy_sub -> Recomb.Quantum.quantum_sub
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.state_contract -> Recomb.Quantum.entropy_sub -> Recomb.Quantum.quantum_sub -> Recomb.Quantum.strong
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.state_contract -> Recomb.Quantum.vN_concave
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.state_contract -> Recomb.Quantum.split_spectral
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.state_contract -> Recomb.Quantum.state_split -> Recomb.Quantum.entry_split
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.recomb_law
+    Recomb.Quantum.state_supremum -> Recomb.Quantum.total_law
+    Recomb.Quantum.state_supremum -> Recomb.positive_supremum
+    NO ROUTE to Recomb.Quantum.vN_deriv
+Recomb.Quantum.state_discrete reaches 564 project constants including itself
+    Recomb.Quantum.state_discrete -> Recomb.Quantum.state_generation
+    Recomb.Quantum.state_discrete -> Recomb.Quantum.state_generation -> Recomb.Quantum.state_comp
+    Recomb.Quantum.state_discrete -> Recomb.Quantum.state_supremum
+    Recomb.Quantum.state_discrete -> Recomb.coef_generation
+    NO ROUTE to Recomb.flow
+Recomb.Quantum.state_continuous reaches 617 project constants including itself
+    Recomb.Quantum.state_continuous -> Recomb.Quantum.state_rep
+    Recomb.Quantum.state_continuous -> Recomb.Quantum.state_rep -> Recomb.Quantum.state_unique
+    Recomb.Quantum.state_continuous -> Recomb.Quantum.state_flow
+    Recomb.Quantum.state_continuous -> Recomb.Quantum.state_flow -> Recomb.branching
+    Recomb.Quantum.state_continuous -> Recomb.Quantum.state_supremum
+    Recomb.Quantum.state_continuous -> Recomb.coef_flow
+    NO ROUTE to Recomb.Quantum.vN_deriv
+Recomb.Quantum.state_infimum reaches 720 project constants including itself
+    Recomb.Quantum.state_infimum -> Recomb.Quantum.stateProduction_ge
+    Recomb.Quantum.state_infimum -> Recomb.Quantum.stateProduction_ge -> Recomb.Quantum.state_loss
+    Recomb.Quantum.state_infimum -> Recomb.Quantum.stateProduction_ge -> Recomb.Quantum.state_loss -> Recomb.Quantum.vN_deriv
+    Recomb.Quantum.state_infimum -> Recomb.Quantum.stateProduction_ge -> Recomb.Quantum.state_loss -> Recomb.Quantum.vN_deriv -> Recomb.Quantum.vN_log
+    Recomb.Quantum.state_infimum -> Recomb.Quantum.stateProduction_ge -> Recomb.Quantum.state_loss -> Recomb.Quantum.vN_deriv -> Recomb.Quantum.vN_log -> Recomb.Quantum.klein
+    Recomb.Quantum.state_infimum -> Recomb.Quantum.stateProduction_law
+    Recomb.Quantum.state_infimum -> Recomb.production_infimum
+    Recomb.Quantum.state_infimum -> Recomb.Quantum.stateProduction_ge -> Recomb.flow_decay
+    NO ROUTE to Recomb.Quantum.state_discrete
 Proof dependency routes passed.
 END ROUTES
 BEGIN KERNEL REPLAY
@@ -345,11 +764,49 @@ replaying Tagged
 replaying Subdivision
 replaying Lazy
 replaying Exponential
+replaying Blocks
+replaying Coefficient
+replaying Words
+replaying Balance
+replaying Hide
+replaying Channel
+replaying Bits
+replaying Static
+replaying Exact
+replaying Halves
+replaying Limits
+replaying Floors
+replaying Refine
+replaying Generations
+replaying Generator
+replaying Branching
+replaying Evolution
+replaying Rates
+replaying Production
+replaying LargeTimes
+replaying Parents
+replaying Observation
+replaying Square
+replaying Changes
+replaying Transition
+replaying Lineage
+replaying Triangular
+replaying Fragmentation
+replaying Spectral
+replaying Relative
+replaying Strong
+replaying Reduce
+replaying Traces
+replaying Concave
+replaying Additive
+replaying States
+replaying StateTime
+replaying StateLoss
 END KERNEL REPLAY
-PASS 44 modules and 138 named standard-only reports.
+PASS 82 modules and 347 named standard-only reports.
 END LEAN
-PASS 44 modules and 138 named standard-only reports.
-Checked 14 route summaries and 44 kernel replay lines.
+PASS 82 modules and 347 named standard-only reports.
+Checked 38 route summaries and 82 kernel replay lines.
 Rejected forbidden dependency, renamed, missing and duplicated reports.
-Digest inventory matches evidence/sources.sha256 55
+Digest inventory matches evidence/sources.sha256 93
 Fresh Lean and exact checks passed.
