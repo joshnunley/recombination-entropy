@@ -1,6 +1,6 @@
 # Sharp entropy contraction for recombination
 
-Verification companion to Joshua Nunley’s paper. The first version of the preprint cites tag v1.0.0. The present state adds Lean proofs of the results which that tag left to the written text. The paper is distributed separately.
+Verification companion to Joshua Nunley’s paper. Version 2 of the preprint cites tag v2.0.0, version 1 cites tag v1.0.0. Tag v2.0.0 adds Lean proofs of the results which the first tag left to the written text. The paper is distributed separately.
 
 [Proof map](PROOFS.md) · [Reproduction](VERIFY.md) · [Lean sources](lean/) · [Replay record](evidence/clean.log)
 
